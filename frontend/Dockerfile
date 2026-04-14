@@ -1,4 +1,4 @@
-FROM node:15.14-alpine
+FROM node:14-alpine
 WORKDIR /app
 EXPOSE 3000
 COPY package.json ./
